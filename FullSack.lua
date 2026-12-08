@@ -587,7 +587,7 @@ SlashCmdList["FULLSACK"] = function(msg)
 			return
 		end
 		for k in pairs(FULLSACK_DATA) do
-			local _, _, charRealm = strfind(k, "%w+;%w+;(%w+)")
+			local _, _, charRealm = strfind(k, "%w+;%w+;(.+)")
 			if charRealm == realm then
 				if strfind(strupper(k), "^"..charToDelete..";") then
 					FULLSACK_DATA[k] = nil
